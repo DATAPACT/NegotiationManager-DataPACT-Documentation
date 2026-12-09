@@ -37,3 +37,4 @@ Installation and usage instructions are available in the [User Documentation](<U
 Progress towards KPIs:
 
 * 04/03/2026: Minor interface improvements.
+* 08/12/2026: Improved negotiation usability through Keycloak sign-in, a refreshed login interface, clearer action feedback and support for accounts with both Consumer and Provider roles.
